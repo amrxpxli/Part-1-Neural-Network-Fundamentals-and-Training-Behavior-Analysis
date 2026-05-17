@@ -1,0 +1,4 @@
+Neurons,Learning Rate,Batch Size,Epochs,Testing Accuracy,Testing Loss
+16,0.001,16,20,0.985,0.0633
+32,0.001,32,30,0.985,0.0619
+64,0.0005,64,40,0.985,0.0725
